@@ -1,0 +1,25 @@
+type AuthResponse {
+    token: String!
+    username: String!
+    email: String!
+}
+
+input RegisterDTo {
+    username: String!
+    email: String!
+    password: String!
+}
+
+input LoginDTO {
+    username: String!
+    password: String!
+}
+
+type Mutation {
+    register(request: RegisterDTo!): AuthResponse!
+    login(request: LoginDTO!): AuthResponse!
+}
+
+type Query {
+    hello: String
+}
